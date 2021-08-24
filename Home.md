@@ -23,3 +23,7 @@ FireFox | C:\Program Files\Mozilla Firefox\
 ShareX | C:\Program Files\ShareX\
 Draw.io Desktop | C:\Program Files\draw.io\
 OBS-studio | C:\Program Files\obs-studio\
+WinScp | C:\Program Files (x86)\WinSCP\
+Github Desktop | C:\Users\MikaV\AppData\Roaming\GitHub Desktop\
+7Zip | C:\Program Files\7-Zip\
+Soryboarder | C:\Program Files\Storyboarder\
