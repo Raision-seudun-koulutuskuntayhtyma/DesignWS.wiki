@@ -10,7 +10,7 @@ Ytimiä | 4
 Verkkokortti | NAT
 Kiintolevy | 60 GB (split)
 
-Käyttöjärjestelmä: Windows 10 Enterprize `21H1` sekä VMWareTools:n laiteohjaimet
+Käyttöjärjestelmä: Windows 10 Enterprise `21H1` sekä VMWareTools:n laiteohjaimet
 
 Käyttäjätunnus `MikaV`, salasana `Q2werty`
 
@@ -26,4 +26,5 @@ OBS-studio | C:\Program Files\obs-studio\
 WinScp | C:\Program Files (x86)\WinSCP\
 Github Desktop | C:\Users\MikaV\AppData\Roaming\GitHub Desktop\
 7Zip | C:\Program Files\7-Zip\
-Soryboarder | C:\Program Files\Storyboarder\
+Storyboarder | C:\Program Files\Storyboarder\
+Microsoft Office | C:\Program Files\Microsoft Office\Office16\
